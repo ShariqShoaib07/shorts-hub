@@ -1,0 +1,10 @@
+# Python packages. Also needed outside pip: FFmpeg (on PATH) and Ollama (https://ollama.com), then:
+#   ollama pull gemma4:12b
+#   ollama pull qwen3.5:9b
+streamlit>=1.50
+pandas>=2.0
+numpy>=1.24
+pillow>=10.0
+pymupdf>=1.24
+requests>=2.31
+edge-tts>=6.1

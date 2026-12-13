@@ -1,0 +1,13 @@
+{
+  "topic": "Open loop vs closed loop",
+  "audience": "complete beginners",
+  "facts": [
+    "An open-loop system does not measure its result. A toaster timer runs for a set time, whatever the toast looks like.",
+    "A closed-loop system measures its result and corrects it. A thermostat-controlled heater is closed loop.",
+    "Closed-loop control copes better with disturbances, such as a window being opened.",
+    "Open-loop control is simpler and cheaper, but it only works when the system is predictable."
+  ],
+  "visuals": [],
+  "status": "reviewed (demo content, written for this repo)",
+  "source": "sample/demo_lecture.pdf page 2 (demo content)"
+}

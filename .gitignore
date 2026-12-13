@@ -1,0 +1,29 @@
+# --- secrets / local config
+.env
+# --- python
+__pycache__/
+*.pyc
+venv/
+.venv/
+# --- instructor lecture material and everything derived from it (NOT for a public repo)
+lectures/*
+!lectures/.gitkeep
+facts/*.json
+curriculum*.json
+!sample/curriculum_demo.json
+review_pack.zip
+review_pack.md
+# --- generated media and logs
+output/
+posts/
+posts_export.zip
+logs/
+eval/runs/
+*.mp4
+*.wav
+*.mp3
+*.log
+
+review_fixes.json
+apply_review.py
+voice_test.py

@@ -1,0 +1,27 @@
+{
+  "topic": "What is a feedback loop?",
+  "audience": "complete beginners",
+  "facts": [
+    "A feedback loop measures an output and uses the measurement to adjust the input.",
+    "A thermostat is a feedback loop: it measures the room temperature and switches the heater on or off.",
+    "The difference between the target and the measured value is called the error.",
+    "With feedback, a system can correct its own mistakes."
+  ],
+  "visuals": [
+    {
+      "template": "loop",
+      "params": {
+        "nodes": [
+          "Target",
+          "Heater",
+          "Room",
+          "Sensor"
+        ]
+      },
+      "title": "A thermostat loop",
+      "shows": "a signal travelling around the loop: target, heater, room, then the sensor feeding back"
+    }
+  ],
+  "status": "reviewed (demo content, written for this repo)",
+  "source": "sample/demo_lecture.pdf page 1 (demo content)"
+}

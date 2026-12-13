@@ -1,0 +1,19 @@
+{
+  "series": "Demo: Feedback from Zero",
+  "lessons": [
+    {
+      "id": "demo_feedback_loop",
+      "title": "What is a feedback loop?",
+      "needs": [],
+      "recap": "A feedback loop measures an output and uses it to adjust the input."
+    },
+    {
+      "id": "demo_open_vs_closed",
+      "title": "Open loop vs closed loop",
+      "needs": [
+        "demo_feedback_loop"
+      ],
+      "recap": "Closed-loop systems measure their result and correct it; open-loop systems do not."
+    }
+  ]
+}
